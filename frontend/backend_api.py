@@ -5,7 +5,7 @@ import json
 
 def upload_document_to_backend(fastapi_base_url: str, uploaded_file):
     """
-    Sends a PDF document to the FastAPI backend for upload and indexing.
+    Sends a PDF document to our  backend for upload and indexing.
     
     Args:
         fastapi_base_url (str): The base URL of the FastAPI backend.
